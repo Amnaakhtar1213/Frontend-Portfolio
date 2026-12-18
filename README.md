@@ -64,16 +64,16 @@ Screenshot: Here's take a quick preview:
     ![KUPONG Home Page](./Screenshots/ss-8.png)
 
      - **Products Page**
-    ![KUPONG Login Page](./Screenshots/ss-9.png)
+    ![products Page](./Screenshots/ss-9.png)
 
      - **Products detail Page**
-    ![KUPONG Jobs Page](./Screenshots/ss-15.png)
+    ![Products Page](./Screenshots/ss-15.png)
 
     - **Cart Page**
-    ![KUPONG Jobs Page](./Screenshots/ss-16.png)
+    ![cart Page](./Screenshots/ss-16.png)
 
     - **Save Page**
-    ![KUPONG Jobs Page](./Screenshots/ss-17.png)
+    ![save Page](./Screenshots/ss-17.png)
 
 
 -  **Live Demo: Here's you take a quick test yourself:**
