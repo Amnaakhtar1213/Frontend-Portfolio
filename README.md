@@ -44,9 +44,6 @@ Screenshot: Here's take a quick preview:
    -  **Checkout page**
      ![choco-Hut checkout Page](Screenshots/ss-6.png)
 
-   -  **Responsive Layout**
-     ![choco-Hut responsive layout](Screenshots/ss-7.png)
-
 -  **Live Demo: Here's you take a quick test yourself:**
     - [choco-Hut live-Demo](https://amnaakhtar1213.github.io/choco-hut/)
 
@@ -64,16 +61,19 @@ Screenshot: Here's take a quick preview:
 -  Screenshot: Here's take a quick preview:
   
      - **Home Page**
-    ![KUPONG Home Page]()
+    ![KUPONG Home Page](./Screenshots/ss-8.png)
 
-     - **Login Page**
-    ![KUPONG Login Page]()
+     - **Products Page**
+    ![KUPONG Login Page](./Screenshots/ss-9.png)
 
-     - **Signup Page**
-    ![KUPONG Signup Page]()
+     - **Products detail Page**
+    ![KUPONG Jobs Page](./Screenshots/ss-15.png)
 
-     - **Jobs Page**
-    ![KUPONG Jobs Page]()
+    - **Cart Page**
+    ![KUPONG Jobs Page](./Screenshots/ss-16.png)
+
+    - **Save Page**
+    ![KUPONG Jobs Page](./Screenshots/ss-17.png)
 
 
 -  **Live Demo: Here's you take a quick test yourself:**
